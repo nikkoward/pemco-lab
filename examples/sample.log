@@ -1,0 +1,6 @@
+2026-09-29 INFO service started
+2026-09-29 ERROR upstream request 502 for request 123456
+2026-09-29 ERROR upstream request 502 for request 123457
+2026-09-29 WARN retry delayed for job 99881
+2026-09-29 WARN retry delayed for job 99882
+2026-09-29 ERROR database timeout after 30000 ms

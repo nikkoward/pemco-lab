@@ -1,0 +1,5 @@
+priority	lead_id	status	days_since_contact	next_action
+14	L-1001	quote_sent	9	Ask whether the quote was reviewed and identify blocker
+10	L-1004	waiting	7	Send concise follow-up with one clear next step
+9	L-1003	no_show	3	Offer a simple reschedule and confirm preferred time
+6	L-1002	new	2	Qualify need and propose the next concrete action
