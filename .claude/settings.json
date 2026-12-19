@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__PEM_Control__start_job",
+      "mcp__PEM_Control__read_job"
+    ]
+  }
+}
